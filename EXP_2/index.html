@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobHunt - Find Your Career</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">JobHunt.</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="jobs.html">Find Jobs</a></li>
+                    <li><a href="#">Companies</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+                <a href="#" class="btn-primary">Post a Job</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Find Your Dream Job Today</h1>
+            <p>Connecting talent with opportunity. Browse thousands of job listings from top companies.</p>
+
+            <form class="search-bar" action="jobs.html">
+                <input type="text" placeholder="Job title, keywords, or company">
+                <input type="text" placeholder="Location">
+                <button type="submit" class="btn-primary">Search</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Opportunities</h2>
+
+            <div class="job-grid">
+                <!-- Job Card 1 -->
+                <div class="job-card">
+                    <div class="job-head">
+                        <div class="company-logo">G</div>
+                        <span class="job-type">Full Time</span>
+                    </div>
+                    <h3 class="job-title">Senior Frontend Developer</h3>
+                    <span class="company-name">Google Inc.</span>
+                    <div class="job-info">
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                        <span><i class="fas fa-dollar-sign"></i> 120k - 150k</span>
+                    </div>
+                    <a href="details.html" class="btn-outline">Apply Now</a>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="job-card">
+                    <div class="job-head">
+                        <div class="company-logo" style="background: #000; color: #fff;">X</div>
+                        <span class="job-type">Part Time</span>
+                    </div>
+                    <h3 class="job-title">UI/UX Designer</h3>
+                    <span class="company-name">X Corp</span>
+                    <div class="job-info">
+                        <span><i class="fas fa-map-marker-alt"></i> San Francisco</span>
+                        <span><i class="fas fa-dollar-sign"></i> 80k - 100k</span>
+                    </div>
+                    <a href="details.html" class="btn-outline">Apply Now</a>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="job-card">
+                    <div class="job-head">
+                        <div class="company-logo" style="background: #f25022; color: #fff;">M</div>
+                        <span class="job-type">Contract</span>
+                    </div>
+                    <h3 class="job-title">Backend Engineer</h3>
+                    <span class="company-name">Microsoft</span>
+                    <div class="job-info">
+                        <span><i class="fas fa-map-marker-alt"></i> Seattle</span>
+                        <span><i class="fas fa-dollar-sign"></i> 130k+</span>
+                    </div>
+                    <a href="details.html" class="btn-outline">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 JobHunt. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

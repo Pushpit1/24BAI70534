@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Frontend Developer - Google - JobHunt</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .details-header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            padding: 40px 0;
+        }
+
+        .details-content {
+            padding: 40px 0;
+            display: flex;
+            gap: 40px;
+        }
+
+        .job-main {
+            flex: 2;
+        }
+
+        .job-sidebar {
+            flex: 1;
+            align-self: flex-start;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .job-title-lg {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .company-meta {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .content-section {
+            margin-bottom: 30px;
+        }
+
+        .content-section h3 {
+            margin-bottom: 15px;
+            font-size: 1.25rem;
+        }
+
+        .content-section p {
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+
+        .content-section ul {
+            list-style: disc;
+            margin-left: 20px;
+            color: var(--text-light);
+        }
+
+        .content-section li {
+            margin-bottom: 8px;
+        }
+
+        .apply-btn-lg {
+            width: 100%;
+            display: block;
+            text-align: center;
+            padding: 15px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: var(--radius);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .details-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">JobHunt.</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="jobs.html">Find Jobs</a></li>
+                    <li><a href="#">Companies</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+                <a href="#" class="btn-primary">Post a Job</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Header Section -->
+    <div class="details-header">
+        <div class="container">
+            <h1 class="job-title-lg">Senior Frontend Developer</h1>
+            <div class="company-meta">
+                <span><i class="fas fa-building"></i> Google Inc.</span>
+                <span><i class="fas fa-map-marker-alt"></i> Remote, USA</span>
+                <span><i class="fas fa-clock"></i> Full Time</span>
+            </div>
+            <a href="apply.html" class="btn-primary" style="display: inline-block;">Apply Now</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container details-content">
+        <main class="job-main">
+            <div class="content-section">
+                <h3>About the Role</h3>
+                <p>We are looking for an experienced Frontend Developer to join our team. You will be responsible for
+                    building high-quality, responsive web applications using modern technologies.</p>
+                <p>The ideal candidate is passionate about user experience, writes clean code, and thrives in a
+                    collaborative environment.</p>
+            </div>
+
+            <div class="content-section">
+                <h3>Key Responsibilities</h3>
+                <ul>
+                    <li>Develop new user-facing features</li>
+                    <li>Build reusable code and libraries for future use</li>
+                    <li>Ensure the technical feasibility of UI/UX designs</li>
+                    <li>Optimize application for maximum speed and scalability</li>
+                    <li>Collaborate with other team members and stakeholders</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h3>Requirements</h3>
+                <ul>
+                    <li>5+ years of experience with JavaScript, HTML, CSS</li>
+                    <li>Proficient in React, Vue, or Angular</li>
+                    <li>Experience with state management libraries (Redux, etc.)</li>
+                    <li>Strong understanding of web performance optimization</li>
+                    <li>Excellent problem-solving skills</li>
+                </ul>
+            </div>
+        </main>
+
+        <aside class="job-sidebar">
+            <div class="card">
+                <h3>Job Overview</h3>
+                <div style="margin-top: 15px; display: flex; flex-direction: column; gap: 15px;">
+                    <div>
+                        <strong>Salary</strong>
+                        <div style="color: var(--text-light);">$120,000 - $150,000</div>
+                    </div>
+                    <div>
+                        <strong>Posted</strong>
+                        <div style="color: var(--text-light);">2 days ago</div>
+                    </div>
+                    <div>
+                        <strong>Experience</strong>
+                        <div style="color: var(--text-light);">Senior Level</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Company Info</h3>
+                <p style="color: var(--text-light); margin: 10px 0;">Google organizes the world's information and makes
+                    it universally accessible and useful.</p>
+                <a href="#" style="color: var(--primary); font-weight: 500;">Visit Website</a>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 JobHunt. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
